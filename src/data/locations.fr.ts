@@ -115,7 +115,6 @@ const locationTranslations: Record<string, LocationTranslation> = {
 		name: "The Elevator",
 		description:
 			"Près d'une ville fonctionnelle se dresse une immense tour de confinement abritant des personnes contaminées par l'Anomite. Ses habitants savent qu'ils sont enfermés et qu'une société normale continue d'exister au-delà de ses murs. Officiellement, la tour surveille leur évolution et détermine si leur réintégration pourra un jour être envisagée. Les déplacements entre ses castes sont strictement contrôlés par un ascenseur central.",
-		linkLabel: "More in 2027",
 	},
 };
 

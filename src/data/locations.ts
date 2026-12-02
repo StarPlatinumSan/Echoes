@@ -222,7 +222,6 @@ const locationDetails: LocationDetails[] = [
 		name: "The Elevator",
 		description:
 			"Near a functioning city-state of The Republic stands an immense containment tower housing people contaminated by Anomite. Its residents know they are confined and that ordinary society continues beyond its walls. Officially, the tower monitors their condition and determines whether reintegration may one day be possible. Movement between its castes is tightly controlled through a central elevator.",
-		link: { label: "More in 2027" },
 	},
 ];
 
