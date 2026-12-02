@@ -4,8 +4,6 @@ export interface InterfaceCopy {
 	app: {
 		brandTitle: string;
 		brandSubtitle: string;
-		sitesIndexed: string;
-		indexedLocations: string;
 		closeLocationDetails: string;
 		switchLanguage: string;
 	};
@@ -103,8 +101,6 @@ export const interfaceCopy: Record<Language, InterfaceCopy> = {
 		app: {
 			brandTitle: "The Vault of Echoes",
 			brandSubtitle: "My Universe.",
-			sitesIndexed: "sites indexed",
-			indexedLocations: "indexed locations",
 			closeLocationDetails: "Close location details",
 			switchLanguage: "Passer au français",
 		},
@@ -200,8 +196,6 @@ export const interfaceCopy: Record<Language, InterfaceCopy> = {
 		app: {
 			brandTitle: "Le Continent de Echoes",
 			brandSubtitle: "Mon Univers.",
-			sitesIndexed: "sites indexés",
-			indexedLocations: "lieux indexés",
 			closeLocationDetails: "Fermer les détails du lieu",
 			switchLanguage: "Switch to English",
 		},

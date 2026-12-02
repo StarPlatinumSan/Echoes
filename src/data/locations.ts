@@ -102,6 +102,7 @@ const locationDetails: LocationDetails[] = [
 	{
 		name: "Edmonton",
 		image: "/images/locations/Edmonton.png",
+		population: "2 000 000",
 		link: { label: "Coming soon" },
 		description:
 			"Echoes of Freedom is a soon-to-be published D&D 5e one-shot set in Edmonton, a mysterious city hidden within the Sealed Continent. Once home to one of the world’s foremost anomaly research laboratories, Edmonton severed all contact with the outside world after harnessing a Thaumiel-class anomaly capable of shielding the city from the Rapture.",

@@ -174,13 +174,6 @@ export default function App() {
 							<span>{copy.app.brandSubtitle}</span>
 						</div>
 					</div>
-					<div
-						className="archive-header__count"
-						aria-label={`${activeLocations.length} ${copy.app.indexedLocations}`}
-					>
-						<span>{String(activeLocations.length).padStart(2, "0")}</span>
-						<small>{copy.app.sitesIndexed}</small>
-					</div>
 				</header>
 			)}
 

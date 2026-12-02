@@ -177,9 +177,6 @@ export function LocationPanel({ location, closing, copy, onClose }: LocationPane
 
 						{sections.length > 0 && (
 							<button ref={archiveTriggerRef} className="location-panel__archive-trigger" type="button" aria-controls={`archive-${location.id}`} aria-expanded={archiveOpen && !archiveClosing} aria-label={copy.openArchive} onClick={openArchive}>
-								<span className="location-panel__archive-trigger-index" aria-hidden="true">
-									{String(sections.length).padStart(2, "0")}
-								</span>
 								<span className="location-panel__archive-trigger-copy">
 									<small>{copy.archiveEntries}</small>
 									<strong>{copy.openArchive}</strong>
@@ -191,7 +188,6 @@ export function LocationPanel({ location, closing, copy, onClose }: LocationPane
 							<section className="related-stories" aria-labelledby={`stories-${location.id}`}>
 								<div className="related-stories__heading">
 									<p className="eyebrow">{copy.relatedTransmissions}</p>
-									<span>{String(location.stories.length).padStart(2, "0")}</span>
 								</div>
 								<h3 id={`stories-${location.id}`}>{copy.storiesFromPlace}</h3>
 								<div className="related-stories__grid">
@@ -232,18 +228,8 @@ export function LocationPanel({ location, closing, copy, onClose }: LocationPane
 						</header>
 
 						<div className="archive-drawer__body">
-							<div className="archive-entries__heading">
-								<p className="eyebrow">AR / {location.id.toUpperCase()}</p>
-								<span>
-									{String(activeSectionIndex + 1).padStart(2, "0")} / {String(sections.length).padStart(2, "0")}
-								</span>
-							</div>
-
 							<div className="archive-entries__viewport" aria-live="polite">
 								<article className="lore-section" key={`${location.id}-${activeSectionIndex}`}>
-									<p className="lore-section__index" aria-hidden="true">
-										{String(activeSectionIndex + 1).padStart(2, "0")}
-									</p>
 									<div>
 										<h3>{activeSection.title}</h3>
 										<p>{activeSection.body}</p>

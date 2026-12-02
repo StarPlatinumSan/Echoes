@@ -788,26 +788,12 @@
     text-transform: uppercase;
   }
 
-  .archive-header__brand div span,
-  .archive-header__count small {
+  .archive-header__brand div span {
     color: var(--ivory-muted);
     font-family: "Cascadia Mono", "Consolas", monospace;
     font-size: 0.48rem;
     letter-spacing: 0.11em;
     text-transform: uppercase;
-  }
-
-  .archive-header__count {
-    display: grid;
-    justify-items: end;
-  }
-
-  .archive-header__count > span {
-    color: var(--brass-bright);
-    font-family: "Arial Narrow", sans-serif;
-    font-size: 1.8rem;
-    font-weight: 300;
-    line-height: 1;
   }
 
   .audio-controls {
@@ -1416,7 +1402,7 @@
 
   .location-panel__archive-trigger {
     display: grid;
-    grid-template-columns: 38px minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr);
     align-items: stretch;
     width: 100%;
     margin: -14px 0 34px;
@@ -1449,19 +1435,6 @@
   .location-panel__archive-trigger:focus-visible {
     outline: 1px solid var(--brass-bright);
     outline-offset: 3px;
-  }
-
-  .location-panel__archive-trigger-index {
-    display: grid;
-    place-items: center;
-    color: var(--brass-bright);
-    font-family: "Cascadia Mono", "Consolas", monospace;
-  }
-
-  .location-panel__archive-trigger-index {
-    border-right: 1px solid rgba(202, 169, 116, 0.22);
-    font-size: 0.54rem;
-    letter-spacing: 0.08em;
   }
 
   .location-panel__archive-trigger-copy {
@@ -1587,29 +1560,7 @@
     padding: 28px 24px 54px;
   }
 
-  .archive-entries__heading {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 16px;
-    padding: 0 2px 14px;
-    border-bottom: 1px solid rgba(202, 169, 116, 0.2);
-  }
-
-  .archive-entries__heading .eyebrow {
-    margin: 0;
-  }
-
-  .archive-entries__heading > span {
-    flex: 0 0 auto;
-    color: var(--brass-bright);
-    font-family: "Cascadia Mono", "Consolas", monospace;
-    font-size: 0.52rem;
-    letter-spacing: 0.1em;
-  }
-
   .archive-entries__viewport {
-    margin-top: 16px;
     overflow: hidden;
     border: 1px solid rgba(202, 169, 116, 0.3);
     background:
@@ -1620,8 +1571,7 @@
 
   .lore-section {
     display: grid;
-    grid-template-columns: 26px 1fr;
-    gap: 14px;
+    grid-template-columns: 1fr;
     padding: 25px 0;
     border-top: 1px solid rgba(202, 169, 116, 0.18);
   }
@@ -1631,13 +1581,6 @@
     padding: 28px 21px 34px;
     border-top: 0;
     animation: archive-entry-in 320ms ease both;
-  }
-
-  .lore-section__index {
-    margin: 3px 0 0;
-    color: var(--brass);
-    font-family: "Cascadia Mono", "Consolas", monospace;
-    font-size: 0.52rem;
   }
 
   .lore-section h3,
@@ -1735,12 +1678,6 @@
     display: flex;
     justify-content: space-between;
     margin-bottom: 9px;
-  }
-
-  .related-stories__heading > span {
-    color: var(--brass-bright);
-    font-family: "Cascadia Mono", "Consolas", monospace;
-    font-size: 0.55rem;
   }
 
   .related-stories > h3 {
@@ -2172,8 +2109,7 @@
       min-width: 32px;
     }
 
-    .archive-header__brand div span,
-    .archive-header__count {
+    .archive-header__brand div span {
       display: none;
     }
 
@@ -2323,10 +2259,6 @@
 
     .location-panel h2 {
       font-size: clamp(2.45rem, 12vw, 3.8rem);
-    }
-
-    .location-panel__archive-trigger {
-      grid-template-columns: 36px minmax(0, 1fr);
     }
 
     .story-card {
