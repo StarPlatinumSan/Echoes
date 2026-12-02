@@ -29,6 +29,7 @@ export function MapControls({
         onClick={onReset}
         disabled={disabled}
         aria-label={copy.reset}
+        title={copy.reset}
       >
         ↺
       </button>

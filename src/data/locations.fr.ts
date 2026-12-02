@@ -12,7 +12,7 @@ const locationTranslations: Record<string, LocationTranslation> = {
 	"zone-01": {
 		name: "Neovia",
 		description:
-			"Neovia est la ville la plus au nord du continent d'Echoes. Réputée pour sa ligne d'horizon néon étincelante et ses imposantes structures néo-architecturales, la ville se trouve à l'avant-garde de l'innovation technologique. Son gouvernement technocratique et son économie axée sur le progrès ont transformé Neovia en une supernation puissante et l'une des sociétés les plus riches et prospères du continent.",
+			"Neovia est la ville la plus au nord du continent d'Echoes. Réputée pour sa ligne d'horizon néon étincelante et ses imposantes structures néo-architecturales, la ville se trouve à l'avant-garde de l'innovation technologique. Son gouvernement technocratique et son économie axée sur le progrès ont transformé Neovia en une supernation puissante et l'une des sociétés les plus riches et prospères du continent. De récents rapports indiquent que la « Déviance » parmi les IA et les androïdes se trouve au cœur des conflits qui secouent Neovia.",
 	},
 	"zone-02": {
 		name: "Mon portfolio",

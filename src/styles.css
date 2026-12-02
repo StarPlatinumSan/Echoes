@@ -1370,10 +1370,6 @@
     text-transform: uppercase;
   }
 
-  .location-panel__external-link span {
-    color: var(--brass-bright);
-  }
-
   .location-panel__external-link:hover,
   .location-panel__external-link:focus-visible {
     border-color: rgba(207, 171, 118, 0.78);
@@ -1420,7 +1416,7 @@
 
   .location-panel__archive-trigger {
     display: grid;
-    grid-template-columns: 38px minmax(0, 1fr) 34px;
+    grid-template-columns: 38px minmax(0, 1fr);
     align-items: stretch;
     width: 100%;
     margin: -14px 0 34px;
@@ -1455,8 +1451,7 @@
     outline-offset: 3px;
   }
 
-  .location-panel__archive-trigger-index,
-  .location-panel__archive-trigger-arrow {
+  .location-panel__archive-trigger-index {
     display: grid;
     place-items: center;
     color: var(--brass-bright);
@@ -1498,17 +1493,6 @@
     font-size: 0.57rem;
     font-weight: 500;
     letter-spacing: 0.08em;
-  }
-
-  .location-panel__archive-trigger-arrow {
-    border-left: 1px solid rgba(202, 169, 116, 0.22);
-    font-size: 0.85rem;
-    transition: transform 220ms ease;
-  }
-
-  .location-panel__archive-trigger:hover
-    .location-panel__archive-trigger-arrow {
-    transform: translateX(-3px);
   }
 
   .archive-drawer {
@@ -1684,7 +1668,7 @@
   .archive-entries__controls button {
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
     gap: 10px;
     min-width: 0;
     min-height: 44px;
@@ -1822,7 +1806,6 @@
 
   .story-card a {
     display: flex;
-    gap: 8px;
     margin-top: auto;
     color: var(--ivory);
     font-family: "Cascadia Mono", "Consolas", monospace;
@@ -1831,10 +1814,6 @@
     text-decoration-color: rgba(207, 171, 118, 0.55);
     text-underline-offset: 4px;
     text-transform: uppercase;
-  }
-
-  .story-card a span {
-    color: var(--brass-bright);
   }
 
   .placement-tool {
@@ -2347,7 +2326,7 @@
     }
 
     .location-panel__archive-trigger {
-      grid-template-columns: 36px minmax(0, 1fr) 34px;
+      grid-template-columns: 36px minmax(0, 1fr);
     }
 
     .story-card {

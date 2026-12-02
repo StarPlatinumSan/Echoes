@@ -161,7 +161,6 @@ export function LocationPanel({ location, closing, copy, onClose }: LocationPane
 							(linkUrl ? (
 								<a className={`location-panel__external-link ${linkNote ? "location-panel__external-link--with-note" : ""}`} href={linkUrl} target="_blank" rel="noopener noreferrer" aria-describedby={linkNote ? linkNoteId : undefined}>
 									{linkLabel}
-									<span aria-hidden="true">↗</span>
 								</a>
 							) : (
 								<button className="location-panel__external-link" type="button" disabled>
@@ -184,9 +183,6 @@ export function LocationPanel({ location, closing, copy, onClose }: LocationPane
 								<span className="location-panel__archive-trigger-copy">
 									<small>{copy.archiveEntries}</small>
 									<strong>{copy.openArchive}</strong>
-								</span>
-								<span className="location-panel__archive-trigger-arrow" aria-hidden="true">
-									←
 								</span>
 							</button>
 						)}
@@ -257,12 +253,10 @@ export function LocationPanel({ location, closing, copy, onClose }: LocationPane
 
 							<nav className="archive-entries__controls" aria-label={copy.archiveEntries}>
 								<button type="button" disabled={activeSectionIndex === 0} onClick={() => setActiveSectionIndex((index) => Math.max(0, index - 1))}>
-									<span aria-hidden="true">←</span>
 									{copy.previousEntry}
 								</button>
 								<button type="button" disabled={activeSectionIndex === sections.length - 1} onClick={() => setActiveSectionIndex((index) => Math.min(sections.length - 1, index + 1))}>
 									{copy.nextEntry}
-									<span aria-hidden="true">→</span>
 								</button>
 							</nav>
 						</div>

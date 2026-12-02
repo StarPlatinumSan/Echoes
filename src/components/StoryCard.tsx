@@ -14,7 +14,6 @@ export function StoryCard({ story }: StoryCardProps) {
         <p>{story.synopsis}</p>
         <a href={story.url} target="_blank" rel="noopener noreferrer">
           {story.buttonLabel}
-          <span aria-hidden="true">↗</span>
         </a>
       </div>
     </article>

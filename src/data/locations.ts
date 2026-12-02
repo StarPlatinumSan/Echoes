@@ -81,7 +81,7 @@ const locationDetails: LocationDetails[] = [
 		image: "/images/locations/Neovia.jpg",
 		population: "11 000 000",
 		description:
-			"Neovia is the northernmost city on the continent of Echoes. Renowned for its radiant neon skyline and towering neo-architecture, the city stands at the forefront of technological innovation. Its technocratic government and progress-driven economy have transformed Neovia into a powerful supernation and one of the continent’s wealthiest and most prosperous societies.",
+			"Neovia is the northernmost city on the continent of Echoes. Renowned for its radiant neon skyline and towering neo-architecture, the city stands at the forefront of technological innovation. Its technocratic government and progress-driven economy have transformed Neovia into a powerful supernation and one of the continent’s wealthiest and most prosperous societies. Recent reports show issues with 'Deviancy' among AI and Androids being at the center of conflicts in Neovia.",
 	},
 	{
 		name: "My Portfolio",
